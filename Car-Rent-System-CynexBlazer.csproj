@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Car_Rent_System_CynexBlazer</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Interfaces\IService\" />
+    <Folder Include="Interfaces\IRepository\" />
+    <Folder Include="DTOs\" />
+    <Folder Include="Services\" />
+    <Folder Include="Repositories\" />
+    <Folder Include="ViewModels\Car\" />
+    <Folder Include="ViewModels\Booking\" />
+    <Folder Include="ViewModels\Customer\" />
+    <Folder Include="ViewModels\Driver\" />
+    <Folder Include="ViewModels\Auth\" />
+    <Folder Include="ViewModels\vehicleOwner\" />
+    <Folder Include="ViewModels\User\" />
+    <Folder Include="Views\Admin\" />
+    <Folder Include="Views\Auth\" />
+    <Folder Include="Views\Customer\" />
+    <Folder Include="Views\Driver\" />
+    <Folder Include="Views\VehicleOwner\" />
+  </ItemGroup>
+
+</Project>
